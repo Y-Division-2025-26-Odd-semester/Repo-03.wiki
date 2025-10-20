@@ -20,4 +20,10 @@ Sensor-based drip and sprinkler systems control water flow based on soil moistur
 ## Harvesting robots and drones:
 Drones can monitor crop health and spray fertilizers/pesticides. Harvesting robots can pick fruits, vegetables, or grains with precision, reducing losses.
 ### Benefits of automation:
-Adding automation in agriculture, it increases yield and productivity. It helps for lowering the reliance on laboring. By using it, we can reduce the production cost of the crops. We can use the resources such as pesticides, water etc. in a more sustainable manner.   
+Adding automation in agriculture, it increases yield and productivity. It helps for lowering the reliance on laboring. By using it, we can reduce the production cost of the crops. We can use the resources such as pesticides, water etc. in a more sustainable manner.  
+## Component needed to build the bot:
+### Table 1: information collected by various sources
+| sl no.| Components or parts to be used | Mechanisms or working principles identified | links |
+|       |:------------------------------:|                                             |       |
+|       | Electronics | Mechanisms       |                                             |       |
+|:-----:|:-----------:|:----------------:|:-------------------------------------------:|:------|
